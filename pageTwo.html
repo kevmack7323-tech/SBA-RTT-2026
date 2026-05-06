@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background-color: #f0f2f5;
+        }
+
+        .login-container {
+            background: grey;
+            padding: 40px;
+            border-radius: 8px;
+            width: 100%;
+            max-width: 400px;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: #04aa6d;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            font-size: 16px;
+        }
+
+
+        .container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            border: 1px solid black;
+        }
+        body {
+    animation: fadeInPage 2s ease-in;
+}
+
+@keyframes fadeInPage {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="login-container">
+            <h2>User Login</h2>
+            <form>
+                <div class="form-group">
+                    <label for="username">UserName</label><br>
+                    <input type="text" id="username" name="username" />
+                </div>
+                <br>
+                <div class="form-group">
+                    <label for="password">password</label><br>
+                    <input type="password" id="password" name="password" />
+                </div>
+                <br>
+                <button type="submit">Login</button>
+            </form>
+            <div class="forgot-password">Forgot password</div>
+        </div>
+    </div>
+
+</body>
+
+</html>

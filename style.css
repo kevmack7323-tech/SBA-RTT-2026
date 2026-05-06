@@ -1,0 +1,96 @@
+.image-kevin {
+    border-radius: 50%;
+    border: 5px solid black;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.name {
+    margin: 0;
+    padding: 1px;
+    display: flex;
+    padding-left: 20px;
+    text-wrap: initial;
+}
+
+.resume {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-align: left;
+    font-size: x-large;
+    display: flex;
+    flex-direction: column;
+    border: 5px solid black;
+    margin: 0 auto;
+    background-color: white;
+    padding: 50px;
+    box-sizing: border-box;
+    width: 95%;   
+    max-width: 900px;  
+    height: 3000px;      
+    margin: 20px auto;
+    padding: 20px;
+
+}
+
+.work,
+.edu,
+.quali {
+    display: flex;
+    background-color:#04aa6d;
+    justify-content: flex-start;
+}
+
+.moma {
+    background-color: lightgrey;
+    display: flex;
+    padding: 0;
+
+}
+
+.yank {
+    background-color: lightgrey;
+    display: flex;
+    padding: 0;
+
+}
+
+.census {
+    background-color: lightgrey;
+    display: flex;
+    padding: 0;
+}
+
+.contact {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    margin: 0;
+    line-height: 0;
+}
+
+.head {
+    display: flex;
+    justify-content: flex-start;
+}
+
+.quali {
+    background-color: black;
+    color: aliceblue;
+    display: flex;
+}
+
+.cations li{
+    margin: 10px;
+}
+
+.date {
+    padding-left: 50px;
+}
+
+.container{
+  display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 2000px;
+
+}
